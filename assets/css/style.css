@@ -8,3 +8,13 @@
     margin: 0;
     box-sizing: inherit;
 }
+header {
+    background-color: #222;
+    color: white;
+    padding: 1rem;
+}
+nav a {
+    color: white;
+    margin-right: 1rem;
+    text-decoration: none;
+}
