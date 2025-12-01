@@ -21,3 +21,9 @@ nav a {
 main {
     padding: 2rem;
 }
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
